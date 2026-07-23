@@ -1,0 +1,168 @@
+.navbar {
+  height: 4.4rem;
+  background-color: #6b46c1;
+  color: white;
+  display: flex;
+  align-items: center;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.nav-container {
+  width: 100%;
+  max-width: 1400px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+  padding: 0 20px;
+}
+
+.nav-logo {
+  height: 3.75rem;
+  width: 15rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  color: white;
+}
+
+.nav-logo img {
+  height: 90%;
+  width: 30%;
+  border-radius: 5px;
+  margin-right: 10px;
+}
+
+.nav-logo span {
+  font-size: 1.5rem;
+  font-weight: 700;
+  font-family: 'Playfair Display', serif;
+}
+
+.nav-address {
+  display: flex;
+  flex-direction: column;
+}
+
+.add1 {
+  color: #cccccc;
+  font-size: 1rem;
+  margin-left: 15px;
+}
+
+.address-icon {
+  display: flex;
+  align-items: center;
+  margin-left: 15px;
+}
+
+.address-icon p {
+  font-size: 1.2rem;
+  margin-left: 3px;
+}
+
+.nav-search {
+  display: flex;
+  justify-content: space-evenly;
+  width: 38.75rem;
+  height: 2.8rem;
+  background-color: antiquewhite;
+  border-radius: 5px;
+}
+
+.search-select {
+  background-color: #f3f3f3;
+  width: 3.75rem;
+  text-align: center;
+  border-top-left-radius: 5px;
+  border-bottom-left-radius: 5px;
+  border: none;
+}
+
+.search-input {
+  width: 100%;
+  font-size: 1rem;
+  border: none;
+  font-style: italic;
+  padding: 0 10px;
+}
+
+.search-icon {
+  width: 3.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.5rem;
+  background-color: #ccdde7;
+  border-top-right-radius: 5px;
+  border-bottom-right-radius: 5px;
+  color: #6b46c1;
+}
+
+.nav-search:hover {
+  border: 2px solid #1f7bb1;
+}
+
+.nav-signin {
+  text-decoration: none;
+  color: white;
+}
+
+.nav-signin span {
+  font-size: 0.9rem;
+}
+
+.nav-sec {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: white;
+}
+
+.nav-user {
+  display: flex;
+  flex-direction: column;
+}
+
+.nav-link {
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+  margin: 0 10px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 1rem;
+}
+
+.nav-cart {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  color: white;
+  text-decoration: none;
+  font-weight: 700;
+}
+
+.nav-cart i {
+  font-size: 32px;
+}
+
+@media (max-width: 768px) {
+  .nav-container {
+    flex-wrap: wrap;
+    height: auto;
+    padding: 10px;
+  }
+
+  .nav-search {
+    width: 100%;
+    order: 3;
+    margin-top: 10px;
+  }
+}

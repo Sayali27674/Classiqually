@@ -1,0 +1,89 @@
+.admin-stock {
+  margin-top: 4.4rem;
+  padding: 40px 0;
+  min-height: calc(100vh - 4.4rem);
+}
+
+.admin-stock h1 {
+  font-size: 2.5rem;
+  margin-bottom: 30px;
+  color: var(--dark);
+}
+
+.stock-table {
+  background: white;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+thead {
+  background-color: var(--primary);
+  color: white;
+}
+
+th,
+td {
+  padding: 15px;
+  text-align: left;
+  border-bottom: 1px solid var(--gray);
+}
+
+tbody tr:hover {
+  background-color: #f5f5ff;
+}
+
+.low-stock {
+  background-color: #fff3cd;
+}
+
+.stock-warning {
+  color: var(--danger);
+  font-weight: bold;
+}
+
+.btn-edit,
+.btn-save,
+.btn-cancel {
+  padding: 8px 15px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-right: 10px;
+}
+
+.btn-edit {
+  background-color: var(--primary);
+  color: white;
+}
+
+.btn-save {
+  background-color: var(--success);
+  color: white;
+}
+
+.btn-cancel {
+  background-color: var(--gray);
+  color: var(--dark);
+}
+
+.btn-edit:hover {
+  background-color: var(--primary-dark);
+}
+
+.btn-save:hover {
+  background-color: #00a085;
+}
+
+input[type="number"] {
+  width: 100px;
+  padding: 8px;
+  border: 2px solid var(--gray);
+  border-radius: 6px;
+}
